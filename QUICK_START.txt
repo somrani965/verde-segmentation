@@ -1,0 +1,99 @@
+🚀 DÉMARRAGE RAPIDE - VERDE SEGMENTATION CLIENT
+
+═════════════════════════════════════════════════════════════════
+
+📋 ÉTAPES :
+
+1️⃣  INSTALLER LES DÉPENDANCES (première fois uniquement)
+   
+   Windows PowerShell / CMD :
+   ───────────────────────────────────────────────────────────
+   pip install -r requirements.txt
+   
+
+2️⃣  PRÉPARER LE MODÈLE (fait ✅)
+   
+   ✅ Modèles déjà générés :
+   - scaler.pkl
+   - kmeans_model.pkl
+
+
+3️⃣  LANCER L'APPLICATION
+   
+   Option A : Cliquer sur RUN.bat (Windows)
+   ────────────────────────────────────────
+   Double-cliquez : RUN.bat
+   
+   Option B : Ligne de commande
+   ────────────────────────────
+   cd "C:\Users\hp\Desktop\Nouveau dossier (7)\BI ML"
+   streamlit run app.py
+
+
+4️⃣  CONNEXION
+   
+   Username : admin
+   Password : 1234
+
+
+═════════════════════════════════════════════════════════════════
+
+📊 UTILISATION :
+
+Page 1 : 🎯 Segmentation
+  → Entrez données RFM du client
+  → Recevez segment + stratégie
+
+Page 2 : 📈 Analyses
+  → Distribution des clusters
+  → Chiffre d'affaires par segment
+  → Heatmap profils
+
+Page 3 : ℹ️ À Propos
+  → Documentation RFM
+  → Explications business
+
+
+═════════════════════════════════════════════════════════════════
+
+📂 FICHIERS GÉNÉRÉS :
+
+✅ app.py                           → Application principale
+✅ prepare_model.py                 → Entrainement modèle
+✅ scaler.pkl                       → RobustScaler
+✅ kmeans_model.pkl                 → Modèle KMeans
+✅ requirements.txt                 → Dépendances Python
+✅ README.md                        → Documentation complète
+✅ RUN.bat                          → Lanceur Windows
+✅ QUICK_START.txt                  → Ce fichier
+
+
+═════════════════════════════════════════════════════════════════
+
+⚠️ TROUBLESHOOTING :
+
+❌ Port 8501 déjà utilisé ?
+   → streamlit run app.py --server.port 8502
+
+❌ Erreur "Module not found" ?
+   → pip install -r requirements.txt
+
+❌ Erreur "CSV not found" ?
+   → Vérifiez : segmentation_clients_RFM.csv présent
+
+
+═════════════════════════════════════════════════════════════════
+
+💡 TIPS :
+
+- Streamlit refresh auto quand on sauvegarde le code
+- Fermez l'app avec Ctrl+C dans le terminal
+- Logs détaillés dans le terminal
+
+
+═════════════════════════════════════════════════════════════════
+
+✅ C'EST PRÊT ! Lancez RUN.bat ou exécutez :
+   streamlit run app.py
+
+═════════════════════════════════════════════════════════════════
